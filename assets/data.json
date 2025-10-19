@@ -1,0 +1,886 @@
+{
+    "categories": {
+        "arr": {
+            "title": "A Realm Reborn",
+            "sub": {
+                "pre-gridania": "Gridania Starter",
+                "pre-limsa": "Limsa Lominsa Starter",
+                "pre-uldah": "Ul'dah Starter",
+                "main": "Seventh Umbral Era (Main)",
+                "post": "Seventh Astral Era (Post)"
+            }
+        },
+        "hw": {
+            "title": "Heavensward",
+            "sub": {
+                "main": "Heavensward Main",
+                "post": "Dragonsong (Main)",
+                "post-p2": "Post-Dragonsong (Post)"
+            }
+        },
+        "stb": {
+            "title": "Stormblood",
+            "sub": {
+                "main": "Stormblood Main",
+                "post": "Post-Stormblood"
+            }
+        },
+        "shb": {
+            "title": "Shadowbringers",
+            "sub": {
+                "main": "Shadowbringers Main",
+                "post": "Post-Shadowbringers",
+                "post-p2": "Post-Shadowbringers II"
+            }
+        },
+        "ew": {
+            "title": "Endwalker",
+            "sub": {
+                "main": "Endwalker Main",
+                "post": "Post-Endwalker"
+            }
+        },
+        "dt": {
+            "title": "Dawntrail",
+            "sub": {
+                "main": "Dawntrail Main",
+                "post": "Post-Dawntrail"
+            }
+        }
+    },
+
+    "quests": [
+        {
+            "name": "Coming to Gridania",
+            "eorzeadb": "https://na.finalfantasyxiv.com/lodestone/playguide/db/quest/298088846dc",
+            "level": 1,
+            "giver": "Bertennant",
+            "location": "New Gridania X: 13.5 Y: 14.1",
+            "unlocks": [],
+            "rewards": [
+                {
+                    "name": "Ring of Fortitude",
+                    "eorzeadb": "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/d8f19a14cde",
+                    "img": "https://lds-img.finalfantasyxiv.com/itemicon/86/86df51f1079dd861d43d8e692b6667e454bd66b5.png?n7.1",
+                    "amount": 1,
+                    "option": true
+                },
+                {
+                    "name": "Ring of Fidelity",
+                    "eorzeadb": "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/6453be461cc",
+                    "img": "https://lds-img.finalfantasyxiv.com/itemicon/dd/dd3b3274d2f365034d9f380d55e2581dd73431e1.png?n7.1",
+                    "amount": 1,
+                    "option": true
+                },
+                {
+                    "name": "Ring of Fortune",
+                    "eorzeadb": "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/6f9a596a7c1",
+                    "img": "https://lds-img.finalfantasyxiv.com/itemicon/83/830629cb845584356e0573925bdcfb7dd464876a.png?n7.1",
+                    "amount": 1,
+                    "option": true
+                },
+                {
+                    "name": "Ring of Freedom",
+                    "eorzeadb": "https://na.finalfantasyxiv.com/lodestone/playguide/db/item/ca2d7227b13",
+                    "img": "https://lds-img.finalfantasyxiv.com/itemicon/be/bebe9196684bdca9b3d8124f7e5bf6bb487029c3.png?n7.1",
+                    "amount": 1,
+                    "option": true
+                }
+            ],
+            "category": "arr:pre-gridania",
+            "pos": 1
+        },
+        {
+            "name": "Close to Home",
+            "eorzeadb": "",
+            "level": 1,
+            "giver": "Mother Miounne",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 2
+        },
+        {
+            "name": "To the Bannock",
+            "eorzeadb": "",
+            "level": 4,
+            "giver": "Mother Miounne",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 3
+        },
+        {
+            "name": "Passing Muster",
+            "eorzeadb": "",
+            "level": 5,
+            "giver": "Galfrid",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 4
+        },
+        {
+            "name": "Chasing Shadows",
+            "eorzeadb": "",
+            "level": 5,
+            "giver": "Galfrid",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 5
+        },
+        {
+            "name": "Eggs over Queasy",
+            "eorzeadb": "",
+            "level": 7,
+            "giver": "Galfrid",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 6
+        },
+        {
+            "name": "Surveying the Damage",
+            "eorzeadb": "",
+            "level": 8,
+            "giver": "Monranguin",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 7
+        },
+        {
+            "name": "A Soldier's Breakfast",
+            "eorzeadb": "",
+            "level": 9,
+            "giver": "Pauline",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 8
+        },
+        {
+            "name": "Spirithold Broken",
+            "eorzeadb": "",
+            "level": 9,
+            "giver": "Galfrid",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 9
+        },
+        {
+            "name": "On to Bentbranch",
+            "eorzeadb": "",
+            "level": 10,
+            "giver": "Mother Miounne",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 10
+        },
+        {
+            "name": "You Shall Not Trespass",
+            "eorzeadb": "",
+            "level": 10,
+            "giver": "Keitha",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 11
+        },
+        {
+            "name": "Don't Look Down",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "Osha Jaab",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 12
+        },
+        {
+            "name": "In the Grim Darkness of the Forest",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "Theodore",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 13
+        },
+        {
+            "name": "Threat Level Elevated",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "Roseline",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 14
+        },
+        {
+            "name": "Migrant Marauders",
+            "eorzeadb": "",
+            "level": 12,
+            "giver": "Eylgar",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 15
+        },
+        {
+            "name": "A Hearer Is Often Late",
+            "eorzeadb": "",
+            "level": 13,
+            "giver": "Lothaire",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 16
+        },
+        {
+            "name": "Salvaging the Scene",
+            "eorzeadb": "",
+            "level": 13,
+            "giver": "Armelle",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 17
+        },
+        {
+            "name": "Leia's Legacy",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Luquelot",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 18
+        },
+        {
+            "name": "Dread Is in the Air",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Luquelot",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 19
+        },
+        {
+            "name": "To Guard a Guardian",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Mother Miounne",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 20
+        },
+        {
+            "name": "Festive Endeavors",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Lewin",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 21
+        },
+        {
+            "name": "Renewing the Covenant",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Mother Miounne",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 22
+        },
+        {
+            "name": "The Gridanian Envoy",
+            "eorzeadb": "",
+            "level": 15,
+            "giver": "Kan-E-Senna",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 23
+        },
+        {
+            "name": "Call of the Sea",
+            "eorzeadb": "",
+            "level": 15,
+            "giver": "Bartholomew",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-gridania",
+            "pos": 24
+        },
+        {
+            "name": "Coming to Limsa Lominsa",
+            "eorzeadb": "",
+            "level": 1,
+            "giver": "Ryssfloh",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 1
+        },
+        {
+            "name": "Close to Home",
+            "eorzeadb": "",
+            "level": 1,
+            "giver": "Baderon",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 2
+        },
+        {
+            "name": "On to Summerford",
+            "eorzeadb": "",
+            "level": 4,
+            "giver": "Baderon",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 3
+        },
+        {
+            "name": "Dressed to Call",
+            "eorzeadb": "",
+            "level": 5,
+            "giver": "Staelwyrn",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 4
+        },
+        {
+            "name": "Lurkers in the Grotto",
+            "eorzeadb": "",
+            "level": 5,
+            "giver": "Staelwyrn",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 5
+        },
+        {
+            "name": "Washed Up",
+            "eorzeadb": "",
+            "level": 7,
+            "giver": "Staelwyrn",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 6
+        },
+        {
+            "name": "Double Dealing",
+            "eorzeadb": "",
+            "level": 8,
+            "giver": "Staelwyrn",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 7
+        },
+        {
+            "name": "Loam Maintenance",
+            "eorzeadb": "",
+            "level": 9,
+            "giver": "Gurcant",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 8
+        },
+        {
+            "name": "Plowshares to Swords",
+            "eorzeadb": "",
+            "level": 9,
+            "giver": "Pfrewahl",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 9
+        },
+        {
+            "name": "Just Deserts",
+            "eorzeadb": "",
+            "level": 9,
+            "giver": "Staelwyrn",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 10
+        },
+        {
+            "name": "Sky-high",
+            "eorzeadb": "",
+            "level": 10,
+            "giver": "Baderon",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 11
+        },
+        {
+            "name": "Thanks a Million",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "Wyrkrhit",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 12
+        },
+        {
+            "name": "Relighting the Torch",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "Fraeloef",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 13
+        },
+        {
+            "name": "On to the Drydocks",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "H'naanza",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 14
+        },
+        {
+            "name": "Without a Doubt",
+            "eorzeadb": "",
+            "level": 12,
+            "giver": "Ahtbyrm",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 15
+        },
+        {
+            "name": "Righting the Shipwright",
+            "eorzeadb": "",
+            "level": 12,
+            "giver": "Haldbroda",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 16
+        },
+        {
+            "name": "Do Angry Pirates Dream",
+            "eorzeadb": "",
+            "level": 13,
+            "giver": "Ahtbyrm",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 17
+        },
+        {
+            "name": "Victory in Peril",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Ghimthota",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 18
+        },
+        {
+            "name": "Men of the Blue Tattoos",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Ghimthota",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 19
+        },
+        {
+            "name": "Feint and Strike",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Baderon",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 20
+        },
+        {
+            "name": "High Society",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Reyner Hansred",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 21
+        },
+        {
+            "name": "A Mizzenmast Repast",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Baderon",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 22
+        },
+        {
+            "name": "The Lominsan Envoy",
+            "eorzeadb": "",
+            "level": 15,
+            "giver": "Merlwyb",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 23
+        },
+        {
+            "name": "Call of the Sea",
+            "eorzeadb": "",
+            "level": 15,
+            "giver": "Bartholomew",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-limsa",
+            "pos": 24
+        },
+        {
+            "name": "Coming to Ul'dah",
+            "eorzeadb": "",
+            "level": 1,
+            "giver": "Wymond",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 1
+        },
+        {
+            "name": "Close to Home",
+            "eorzeadb": "",
+            "level": 1,
+            "giver": "Momodi",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 2
+        },
+        {
+            "name": "We Must Rebuild",
+            "eorzeadb": "",
+            "level": 4,
+            "giver": "Momodi",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 3
+        },
+        {
+            "name": "Nothing to See Here",
+            "eorzeadb": "",
+            "level": 5,
+            "giver": "Papashan",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 4
+        },
+        {
+            "name": "Underneath the Sultantree",
+            "eorzeadb": "",
+            "level": 5,
+            "giver": "Papashan",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 5
+        },
+        {
+            "name": "Step Nine",
+            "eorzeadb": "",
+            "level": 6,
+            "giver": "Cicidoa",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 6
+        },
+        {
+            "name": "Prudence at This Junction",
+            "eorzeadb": "",
+            "level": 8,
+            "giver": "Roger",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 7
+        },
+        {
+            "name": "Out of House and Home",
+            "eorzeadb": "",
+            "level": 9,
+            "giver": "Warin",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 8
+        },
+        {
+            "name": "Way Down in the Hole",
+            "eorzeadb": "",
+            "level": 9,
+            "giver": "Zuzumeda",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 9
+        },
+        {
+            "name": "Takin' What They're Givin'",
+            "eorzeadb": "",
+            "level": 10,
+            "giver": "Momodi",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 10
+        },
+        {
+            "name": "Supply and Demands",
+            "eorzeadb": "",
+            "level": 10,
+            "giver": "Dadanen",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 11
+        },
+        {
+            "name": "Give It to Me Raw",
+            "eorzeadb": "",
+            "level": 10,
+            "giver": "Drunken Stag",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 12
+        },
+        {
+            "name": "The Perfect Swarm",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "Drunken Stag",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 13
+        },
+        {
+            "name": "Last Letter to Lost Hope",
+            "eorzeadb": "",
+            "level": 11,
+            "giver": "Fufulupa",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 14
+        },
+        {
+            "name": "Heir Today, Gone Tomorrow",
+            "eorzeadb": "",
+            "level": 12,
+            "giver": "Leofric",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 15
+        },
+        {
+            "name": "Passing the Blade",
+            "eorzeadb": "",
+            "level": 12,
+            "giver": "Leofric",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 16
+        },
+        {
+            "name": "Following Footfalls",
+            "eorzeadb": "",
+            "level": 13,
+            "giver": "Fufulupa",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 17
+        },
+        {
+            "name": "Storms on the Horizon",
+            "eorzeadb": "",
+            "level": 13,
+            "giver": "Nunuzofu",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 18
+        },
+        {
+            "name": "Oh Captain, My Captain",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Merilda",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 19
+        },
+        {
+            "name": "Secrets and Lies",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Fufulupa",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 20
+        },
+        {
+            "name": "Duty, Honor, Country",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Momodi",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 21
+        },
+        {
+            "name": "A Matter of Tradition",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Owyne",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 22
+        },
+        {
+            "name": "A Royal Reception",
+            "eorzeadb": "",
+            "level": 14,
+            "giver": "Momodi",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 23
+        },
+        {
+            "name": "The Ul'dahn Envoy",
+            "eorzeadb": "",
+            "level": 15,
+            "giver": "Raubahn",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 24
+        },
+        {
+            "name": "Call of the Sea",
+            "eorzeadb": "",
+            "level": 15,
+            "giver": "Serpent Officer",
+            "location": "",
+            "unlocks": [],
+            "rewards": [],
+            "category": "arr:pre-uldah",
+            "pos": 25
+        }
+    ]
+}
